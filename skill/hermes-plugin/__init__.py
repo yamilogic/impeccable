@@ -43,6 +43,8 @@ def _project_trusted(root: str) -> bool:
     try:
         from pathlib import Path
         from agent.skill_utils import is_project_root_trusted
+import utils.transport
+import utils.session
         return bool(is_project_root_trusted(Path(root)))
     except Exception:
         return False
